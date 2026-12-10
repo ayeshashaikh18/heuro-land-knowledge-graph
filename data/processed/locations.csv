@@ -1,0 +1,5 @@
+﻿level,entity_id,name,name_script,code,parent_id,latitude,longitude,recorded_area_hectares,gram_panchayat,block,geodashboard_khatauni_digitized,geodashboard_bhunaksha_linked,geodashboard_georeferenced,source_reference
+state,S_09,Uttar Pradesh,उत्तर प्रदेश,09,,,,,,,,,,UP GeoDashboard; Heuro assignment PDF (Data Normalization & Knowledge Graph Challenge v2)
+district,D_138,Meerut,मेरठ,138,S_09,,,,,,,,,UP GeoDashboard; Heuro assignment PDF (Data Normalization & Knowledge Graph Challenge v2)
+tehsil,T_00732,Sardhana,सरधना,00732,D_138,,,,,,,,,UP GeoDashboard; Heuro assignment PDF (Data Normalization & Knowledge Graph Challenge v2)
+village,V_118661,Mataur,मटौर,118661,T_00732,29.137756,77.71622,489.94,Mataur,Daurala,yes,yes,yes,UP GeoDashboard; Heuro assignment PDF (Data Normalization & Knowledge Graph Challenge v2)

@@ -1,0 +1,100 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d1" for="edge" attr.name="relationship" attr.type="string" />
+  <key id="d0" for="node" attr.name="category" attr.type="string" />
+  <graph edgedefault="directed">
+    <node id="Parcel">
+      <data key="d0">land</data>
+    </node>
+    <node id="Khasra">
+      <data key="d0">land</data>
+    </node>
+    <node id="Owner">
+      <data key="d0">ownership</data>
+    </node>
+    <node id="Village">
+      <data key="d0">administrative</data>
+    </node>
+    <node id="Tehsil">
+      <data key="d0">administrative</data>
+    </node>
+    <node id="District">
+      <data key="d0">administrative</data>
+    </node>
+    <node id="State">
+      <data key="d0">administrative</data>
+    </node>
+    <node id="Infrastructure">
+      <data key="d0">infrastructure</data>
+    </node>
+    <node id="Road">
+      <data key="d0">infrastructure</data>
+    </node>
+    <node id="RailwayStation">
+      <data key="d0">infrastructure</data>
+    </node>
+    <node id="RailwayLine">
+      <data key="d0">infrastructure</data>
+    </node>
+    <node id="Canal">
+      <data key="d0">infrastructure</data>
+    </node>
+    <node id="WaterBody">
+      <data key="d0">infrastructure</data>
+    </node>
+    <node id="ClimateObservation">
+      <data key="d0">observation</data>
+    </node>
+    <node id="SatelliteObservation">
+      <data key="d0">observation</data>
+    </node>
+    <node id="DataSource">
+      <data key="d0">provenance</data>
+    </node>
+    <edge source="Parcel" target="Owner">
+      <data key="d1">owned_by</data>
+    </edge>
+    <edge source="Parcel" target="Khasra">
+      <data key="d1">has_khasra</data>
+    </edge>
+    <edge source="Parcel" target="Village">
+      <data key="d1">located_in</data>
+    </edge>
+    <edge source="Parcel" target="Infrastructure">
+      <data key="d1">near</data>
+    </edge>
+    <edge source="Parcel" target="ClimateObservation">
+      <data key="d1">has_climate_observation</data>
+    </edge>
+    <edge source="Parcel" target="SatelliteObservation">
+      <data key="d1">observed_in</data>
+    </edge>
+    <edge source="Parcel" target="DataSource">
+      <data key="d1">derived_from</data>
+    </edge>
+    <edge source="Village" target="Tehsil">
+      <data key="d1">located_in</data>
+    </edge>
+    <edge source="Tehsil" target="District">
+      <data key="d1">located_in</data>
+    </edge>
+    <edge source="District" target="State">
+      <data key="d1">located_in</data>
+    </edge>
+    <edge source="Road" target="Infrastructure">
+      <data key="d1">is_a</data>
+    </edge>
+    <edge source="RailwayStation" target="Infrastructure">
+      <data key="d1">is_a</data>
+    </edge>
+    <edge source="RailwayLine" target="Infrastructure">
+      <data key="d1">is_a</data>
+    </edge>
+    <edge source="Canal" target="Infrastructure">
+      <data key="d1">is_a</data>
+    </edge>
+    <edge source="WaterBody" target="Infrastructure">
+      <data key="d1">is_a</data>
+    </edge>
+  </graph>
+</graphml>

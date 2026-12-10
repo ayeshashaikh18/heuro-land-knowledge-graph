@@ -1,0 +1,29 @@
+STATE_ID = "S_09"
+STATE_NAME = "Uttar Pradesh"
+STATE_NAME_SCRIPT = "उत्तर प्रदेश"
+STATE_CODE = "09"
+
+DISTRICT_ID = "D_138"
+DISTRICT_NAME = "Meerut"
+DISTRICT_NAME_SCRIPT = "मेरठ"
+DISTRICT_CODE = "138"
+
+TEHSIL_ID = "T_00732"
+TEHSIL_NAME = "Sardhana"
+TEHSIL_NAME_SCRIPT = "सरधना"
+TEHSIL_CODE = "00732"
+
+VILLAGE_ID = "V_118661"
+VILLAGE_NAME = "Mataur"
+VILLAGE_NAME_SCRIPT = "मटौर"
+VILLAGE_CODE = "118661"
+GRAM_PANCHAYAT = "Mataur"
+BLOCK = "Daurala"
+LATITUDE = 29.137756
+LONGITUDE = 77.716220
+RECORDED_AREA_HECTARES = 489.94
+
+ASSIGNMENT_SOURCE = "Heuro assignment PDF (Data Normalization & Knowledge Graph Challenge v2)"
+ASSIGNMENT_URL = "provided assignment document"
+GEODASHBOARD_SOURCE = "UP GeoDashboard"
+BHULEKH_URL = "https://upbhulekh.gov.in/"

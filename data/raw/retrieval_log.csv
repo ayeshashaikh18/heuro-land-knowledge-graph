@@ -1,0 +1,4 @@
+access_time_utc,source,url,status,http_status,saved_file,note
+2026-12-07T10:41:48Z,UP GeoDashboard,https://upbhulekh.gov.in/GeoDashboard/public_report?distCode=138&tehsilCode=00732,success,200,data\raw\geodashboard\geodashboard_meerut_sardhana.html,
+2026-12-07T10:42:11Z,NASA POWER,https://power.larc.nasa.gov/api/temporal/daily/point?parameters=T2M%2CPRECTOTCORR%2CALLSKY_SFC_SW_DWN&community=AG&longitude=77.7162&latitude=29.1378&start=20261001&end=20261031&format=JSON,success,200,data\raw\nasa_power\nasa_power_daily_202610.json,
+2026-12-07T10:43:12Z,OpenStreetMap Overpass,https://overpass-api.de/api/interpreter,success,200,data\raw\osm\osm_overpass_5km.json,POST query saved as osm_overpass_5km_query.txt
